@@ -1,0 +1,1 @@
+Use the data from the data set to analyze the click counts per day of the individual advertisement campaigns over a different period of time and identify/evaluate campaigns success on different base/perspective.
